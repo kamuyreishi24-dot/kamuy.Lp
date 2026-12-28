@@ -77,7 +77,10 @@ section{padding:72px 0}
 .top .num::after{display:none}
 .top h1{font-family:"Shippori Mincho B1",var(--jp);font-weight:800;font-size:26px;line-height:1.7;letter-spacing:.18em;margin:4px 0 6px;color:var(--frost)}
 .sg{position:relative;width:min(240px,64vw);aspect-ratio:1;margin:18px auto 0}
-.sg canvas{position:absolute;inset:-14%;width:128%;height:128%;-webkit-mask:radial-gradient(circle,#000 50%,transparent 70%);mask:radial-gradient(circle,#000 50%,transparent 70%)}
+.kn{margin:14px auto 22px}
+.knot{display:block;height:190px;width:auto;margin:0 auto;overflow:visible}
+.knot path{fill:none;stroke:#c9463b;stroke-width:2.8;stroke-linecap:round;stroke-linejoin:round}
+.knot .un{stroke:#0b1727;stroke-width:8}
 .sg svg{position:relative;width:100%;height:100%;display:block}
 .top .l{font-size:15px;line-height:2.05;margin-top:16px}
 .top .l b{color:var(--mint);font-weight:600}
@@ -108,8 +111,8 @@ section{padding:72px 0}
  <div class="wrap">
   <p class="num">受付</p>
   <h1>お申し込みを、<br>受けとりました</h1>
-  <div class="sg" id="sg"></div>
-  <p class="l">九星と、生まれた日の星から、<br>視はじめています。</p>
+  <div class="kn" aria-hidden="true"><svg class="knot" viewBox="0 0 120 236"><path d="M101.2 86.9C118.7 77.2 60 60.9 60 34.9V0"/><path d="M101.2 86.9L91.6 92.3L82.8 97.4L74.8 102.3L67.4 106.9L60.7 111.4L54.7 115.6L49.3 119.6L44.5 123.4L40.2 126.9L36.5 130.3L33.3 133.5L30.5 136.5L28.3 139.3L26.4 141.9L25.0 144.3L23.9 146.5L23.3 148.6L22.9 150.5L22.9 152.2L23.1 153.8L23.7 155.2L24.5 156.4L25.5 157.5L26.7 158.5L28.1 159.3L29.7 159.9L31.4 160.5L33.3 160.9L35.3 161.1L37.4 161.3L39.6 161.3L41.9 161.2L44.2 161.0L46.5 160.7L48.9 160.3L51.3 159.8L53.7 159.2L56.1 158.5L58.5 157.7L60.8 156.8L63.1 155.9L65.3 154.9L67.5 153.8L69.6 152.6L71.6 151.4L73.5 150.1L75.3 148.7L77.1 147.3L78.7 145.9L80.1 144.4L81.5 142.9L82.7 141.3L83.8 139.7L84.8 138.1L85.6 136.5L86.3 134.8L86.8 133.1L87.2 131.4L87.4 129.7L87.5 128.0L87.4 126.3L87.2 124.6L86.8 122.9L86.3 121.2L85.6 119.5L84.8 117.9L83.8 116.3L82.7 114.7L81.5 113.1L80.1 111.6L78.7 110.1L77.1 108.7L75.3 107.3L73.5 105.9L71.6 104.6L69.6 103.4L67.5 102.2L65.3 101.1L63.1 100.1L60.8 99.2L58.5 98.3L56.1 97.5L53.7 96.8L51.3 96.2L48.9 95.7L46.5 95.3L44.2 95.0L41.9 94.8L39.6 94.7L37.4 94.7L35.3 94.9L33.3 95.1L31.4 95.5L29.7 96.1L28.1 96.7L26.7 97.5L25.5 98.5L24.5 99.6L23.7 100.8L23.1 102.2L22.9 103.8L22.9 105.5L23.3 107.4L23.9 109.5L25.0 111.7L26.4 114.1L28.3 116.7L30.5 119.5L33.3 122.5L36.5 125.7L40.2 129.1L44.5 132.6L49.3 136.4L54.7 140.4L60.7 144.6L67.4 149.1L74.8 153.7L82.8 158.6L91.6 163.7L101.2 169.1C118.7 178.8 60 195.1 60 221.1V236"/><path class="un" d="M77.1 108.7L75.3 107.3L73.5 105.9L71.6 104.6L69.6 103.4L67.5 102.2L65.3 101.1"/><path d="M80.1 111.6L78.7 110.1L77.1 108.7L75.3 107.3L73.5 105.9L71.6 104.6L69.6 103.4L67.5 102.2L65.3 101.1L63.1 100.1L60.8 99.2"/><path class="un" d="M54.7 115.6L49.3 119.6L44.5 123.4L40.2 126.9L36.5 130.3L33.3 133.5L30.5 136.5"/><path d="M67.4 106.9L60.7 111.4L54.7 115.6L49.3 119.6L44.5 123.4L40.2 126.9L36.5 130.3L33.3 133.5L30.5 136.5L28.3 139.3L26.4 141.9"/><path class="un" d="M49.3 136.4L54.7 140.4L60.7 144.6L67.4 149.1L74.8 153.7L82.8 158.6L91.6 163.7"/><path d="M40.2 129.1L44.5 132.6L49.3 136.4L54.7 140.4L60.7 144.6L67.4 149.1L74.8 153.7L82.8 158.6L91.6 163.7L101.2 169.1"/></svg></div>
+  <p class="l">気の巡りと霊視で、<br>視はじめています。</p>
   <p class="when"><b>まもなく</b>　受付のメール<br><b id="daysText">3日以内</b>　鑑定のページのお知らせ<br>届かないときは、迷惑メールのフォルダを</p>
  </div>
 </header>
@@ -121,11 +124,11 @@ section{padding:72px 0}
   <h2 class="h">この鑑定で、分かること</h2>
   <ol class="pts">
    <li><span class="ic" aria-hidden="true"><svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="20" fill="none" stroke="currentColor" stroke-opacity=".25"/><path d="M22 11L29 22L22 33L15 22Z" fill="none" stroke="#2aa58f" stroke-width="1.3"/><circle cx="22" cy="22" r="1.8" fill="#2aa58f"/></svg></span>
-    <div><b>止めている一文</b><span class="jw">願っているのに<wbr>動けない。<wbr>その手前で<wbr>いつも出てくる<wbr>言葉、<wbr>マインドブロックを<wbr>見つけます。</span></div></li>
+    <div><b>止めている一文と、その奥</b><span class="jw">動けなくなる<wbr>手前で鳴る言葉、<wbr>マインドブロック。<wbr>その奥の本音と、<wbr>自分と交わした<wbr>約束まで<wbr>降ります。</span></div></li>
    <li><span class="ic" aria-hidden="true"><svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="20" fill="none" stroke="currentColor" stroke-opacity=".25"/><path d="M22 22L36 12" stroke="#2f7fb0" stroke-width="1.3"/><circle cx="22" cy="22" r="1.8" fill="#2f7fb0"/><circle cx="36" cy="12" r="3" fill="#2f7fb0"/></svg></span>
-    <div><b>もともとの強み</b><span class="jw">生まれた日の星に<wbr>出ている、<wbr>あなたの力。<wbr>足りないものを<wbr>探すより、<wbr>先にお伝えします。</span></div></li>
+    <div><b>もともとの強み</b><span class="jw">あなたが<wbr>生まれ持った力。<wbr>足りないものを<wbr>探すより、<wbr>先にお伝えします。</span></div></li>
    <li><span class="ic" aria-hidden="true"><svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="20" fill="none" stroke="currentColor" stroke-opacity=".25"/><path d="M10 26Q22 10 34 26" fill="none" stroke="#6a4fc0" stroke-width="1.3"/><circle cx="22" cy="18" r="1.8" fill="#6a4fc0"/></svg></span>
-    <div><b>次に動く時期</b><span class="jw">九星の巡りから、<wbr>動く月と<wbr>待つ月を。<wbr>今週できる<wbr>小さな一つも<wbr>添えます。</span></div></li>
+    <div><b>次に動く時期</b><span class="jw">気の巡りから、<wbr>動く月と<wbr>待つ月を。<wbr>今週できる<wbr>小さな一つも<wbr>添えます。</span></div></li>
   </ol>
   <p class="close jw">一文に<wbr>気づいた日から、<br>選べることが<wbr>増えていきます。</p>
  </div>
@@ -153,94 +156,12 @@ var CONFIG = {
   DAYS: '3日以内',              // 届くまでの目安。LP と同じ値
   INVITE_LINE: true             // 本鑑定の招待制（NEXT_TASKS_45 TASK 6）は ship 済み（2026-10-07）
 };
-var PUB_KANJI_NUM_ = ['一', '二', '三', '四', '五', '六', '七', '八', '九', '十'];
-function pubSigilPts_(seedStr, size) {
-  var h = 2166136261;
-  Array.from(String(seedStr)).forEach(function (ch) { h ^= ch.charCodeAt(0); h = Math.imul(h, 16777619) >>> 0; });
-  function R() { h = Math.imul(h ^ (h >>> 15), 2246822507) >>> 0; h = Math.imul(h ^ (h >>> 13), 3266489909) >>> 0; return ((h ^= h >>> 16) >>> 0) / 4294967296; }
-  var c = size / 2, pts = [], fs = [], ang = [];
-  for (var i = 0; i < 7; i++) { var a = (i / 7) * Math.PI * 2 + R() * 0.7 - 0.35 - Math.PI / 2, f = 0.38 + R() * 0.5, r = c * f; pts.push([c + Math.cos(a) * r, c + Math.sin(a) * r]); fs.push(f); ang.push(a); }
-  var starR = pts.map(function (p, j) { return j === 0 ? 3.2 : 1.8 + R() * 1.2; });
-  return { c: c, pts: pts, f: fs, ang: ang, starR: starR };
-}
-var PUB_SG_DEFS_ = '<defs><linearGradient id="sg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5fe0c4"/><stop offset=".5" stop-color="#8fc9f5"/><stop offset="1" stop-color="#a58bf0"/></linearGradient></defs>';
-/** 紋の枠（円・72 の目盛り・点線の内円）。 */
-function pubSigilFrame_(c, stroke) {
-  var ticks = '';
-  for (var k = 0; k < 72; k++) {
-    var an = k / 72 * Math.PI * 2, r1 = c - 2, r2 = c - (k % 6 === 0 ? 9 : 5);
-    ticks += '<line x1="' + (c + Math.cos(an) * r1).toFixed(1) + '" y1="' + (c + Math.sin(an) * r1).toFixed(1) + '" x2="' + (c + Math.cos(an) * r2).toFixed(1) + '" y2="' + (c + Math.sin(an) * r2).toFixed(1) + '" stroke="' + stroke + '" stroke-opacity="' + (k % 6 === 0 ? .45 : .2) + '" stroke-width=".7"/>';
-  }
-  return '<circle cx="' + c + '" cy="' + c + '" r="' + (c - 2) + '" fill="none" stroke="' + stroke + '" stroke-opacity=".28" stroke-width=".8"/>' + ticks +
-    '<circle cx="' + c + '" cy="' + c + '" r="' + (c * .62) + '" fill="none" stroke="' + stroke + '" stroke-opacity=".14" stroke-width=".8" stroke-dasharray="2 5"/>';
-}
-/** 七つの星を結ぶ線（0→3→6→2→5→1→4）。 */
-function pubSigilPath_(pts) { return [0, 3, 6, 2, 5, 1, 4].map(function (k, j) { return (j ? 'L' : 'M') + pts[k][0].toFixed(1) + ' ' + pts[k][1].toFixed(1); }).join('') + 'Z'; }
-/** 線の長さ（閉じた七角の星の全長・切り上げ＋余白）。描く動きの dasharray に使う（固定の 900・1400 だと長い紋で最後の線が描かれずに止まる。2026-10-07）。 */
-function pubSigilLen_(pts) { var o = [0, 3, 6, 2, 5, 1, 4, 0], L = 0; for (var j = 1; j < o.length; j++) { var a = pts[o[j - 1]], b = pts[o[j]]; L += Math.sqrt(Math.pow(a[0] - b[0], 2) + Math.pow(a[1] - b[1], 2)); } return Math.ceil(L) + 8; }
-/**
- * あなたの紋（見本の sigil() と同じ計算。同じ種には必ず同じ形）。円・目盛り・七つの星を結ぶ線・中心の菱形。
- */
-function pubSigil_(seedStr, size, stroke) {
-  var d = pubSigilPts_(seedStr, size), c = d.c;
-  var stars = d.pts.map(function (p, j) { return '<circle cx="' + p[0].toFixed(1) + '" cy="' + p[1].toFixed(1) + '" r="' + d.starR[j] + '" fill="url(#sg)"/>'; }).join('');
-  return '<svg viewBox="0 0 ' + size + ' ' + size + '" class="sigil" aria-hidden="true">' + PUB_SG_DEFS_ + '\n' +
-    '   ' + pubSigilFrame_(c, stroke) + '\n' +
-    '   <path class="sgl" style="--len:' + pubSigilLen_(d.pts) + '" d="' + pubSigilPath_(d.pts) + '" fill="none" stroke="url(#sg)" stroke-width="1.1" stroke-linejoin="round"/>' + stars + '\n' +
-    '   <path d="M' + c + ' ' + (c - 9) + 'L' + (c + 6) + ' ' + c + 'L' + c + ' ' + (c + 9) + 'L' + (c - 6) + ' ' + c + 'Z" fill="none" stroke="' + stroke + '" stroke-opacity=".6" stroke-width=".9"/></svg>';
-}
-function pubMonRead_(seedStr) {
-  var d = pubSigilPts_(seedStr, 300), f = d.f;
-  var far = 1, deep = 1;
-  for (var i = 2; i < 7; i++) { if (f[i] > f[far]) far = i; if (f[i] < f[deep]) deep = i; }
-  return { d: d, core: f[0] >= 0.63 ? 'far' : 'near', far: far, deep: deep, rest: [1, 2, 3, 4, 5, 6].filter(function (i) { return i !== far; }) };
-}
-var ADDRESSEE_HONORIFICS_ = ['様', 'さま', 'サマ', 'さん', '殿', 'どの'];
-function buildAddresseeText_(name) {
-  var base = String(name == null ? '' : name).replace(/[\s　]+/g, ' ').trim();
-  if (!base) return '';
-  for (var i = 0; i < ADDRESSEE_HONORIFICS_.length; i++) {
-    var suffix = ADDRESSEE_HONORIFICS_[i];
-    if (base.length > suffix.length && base.slice(-suffix.length) === suffix) {
-      base = base.slice(0, -suffix.length).trim();
-      break;
-    }
-  }
-  return base ? base + '様' : '';
-}
-
-function sky(cv, px, py, n, k) {
-  n = n || 230; k = k || 1;
-  var ctx = cv.getContext('2d'), W, H, cx, cy, stars = [], still = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches, t0 = performance.now(), run = true, raf = 0;
-  var cols = ['232,240,246', '159,245,224', '143,201,245', '165,139,240'];
-  function size() {
-    var dpr = Math.min(2, window.devicePixelRatio || 1); W = cv.clientWidth; H = cv.clientHeight; cv.width = W * dpr; cv.height = H * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    cx = W * px; cy = H * py; var R = Math.hypot(Math.max(cx, W - cx), Math.max(cy, H - cy)), s = 20261007; stars = [];
-    var rnd = function () { s = (s * 16807) % 2147483647; return s / 2147483647; };
-    for (var i = 0; i < n; i++) { var v = rnd(); stars.push({ r: 14 + Math.pow(rnd(), .75) * R, a: rnd() * 6.2832, len: .12 + rnd() * .55, w: .35 + rnd() * 1.05, al: (.12 + rnd() * .5) * k, c: v < .64 ? cols[0] : v < .8 ? cols[1] : v < .93 ? cols[2] : cols[3] }); }
-  }
-  function frame(now) {
-    var rot = (now - t0) / 1000 * .018; ctx.clearRect(0, 0, W, H);
-    for (var i = 0; i < stars.length; i++) {
-      var st = stars[i], a = st.a + rot;
-      for (var k = 0; k < 4; k++) { ctx.beginPath(); ctx.arc(cx, cy, st.r, a - st.len * (1 - k / 4), a - st.len * (1 - (k + 1) / 4)); ctx.strokeStyle = 'rgba(' + st.c + ',' + (st.al * (k + 1) / 5).toFixed(3) + ')'; ctx.lineWidth = st.w; ctx.stroke(); }
-      ctx.beginPath(); ctx.arc(cx + Math.cos(a) * st.r, cy + Math.sin(a) * st.r, st.w * .85, 0, 6.2832); ctx.fillStyle = 'rgba(' + st.c + ',' + Math.min(1, st.al + .35).toFixed(3) + ')'; ctx.fill();
-    }
-    if (!still && run && cv.isConnected) raf = requestAnimationFrame(frame);
-  }
-  size(); frame(t0);
-  window.addEventListener('resize', function () { size(); if (still) frame(performance.now()); });
-  if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { run = es[0].isIntersecting; if (run && !still) { cancelAnimationFrame(raf); raf = requestAnimationFrame(frame); } }).observe(cv);
-}
-
 (function () {
   var $ = function (id) { return document.getElementById(id); };
   $('daysText').textContent = CONFIG.DAYS;
   $('inv').hidden = !CONFIG.INVITE_LINE;
   /* 印だけを出す */
-  $('sg').innerHTML = '<canvas aria-hidden="true"></canvas><svg viewBox="0 0 240 240" aria-hidden="true">' + pubSigilFrame_(120, '#e8f0f6') +
-    '<path d="M120 104L131 120L120 136L109 120Z" fill="none" stroke="#9ff5e0" stroke-width="1.4"/><circle cx="120" cy="120" r="2.2" fill="#eafffa"/></svg>';
-  try { sky($('sg').querySelector('canvas'), .5, .5, 90, .7); } catch (x) { /* 軌跡が無くても印は出る */ }
+  /* 印（赤い結び目）は HTML にそのまま置く */
   var th = $('th');
   if (/^https:\/\//.test(CONFIG.THREADS_URL)) { th.href = CONFIG.THREADS_URL; th.target = '_blank'; th.rel = 'noopener'; } else { th.parentNode.hidden = true; }
 })();

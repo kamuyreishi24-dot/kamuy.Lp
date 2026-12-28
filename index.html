@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>神威 霊視鑑定</title>
-<meta name="description" content="願っているのに、動けない。その手前にある一文を、九星気学と生まれた日の星、霊視で神威が視ます。無料の霊視鑑定です。">
+<meta name="description" content="平気なふりの奥で、まだ言えていないことを、神威が視ます。無料の霊視鑑定です。">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500;600;700&family=Shippori+Mincho+B1:wght@700;800&family=Cormorant+Garamond:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
 <style>
@@ -70,11 +70,14 @@ section{padding:84px 0}
 .night .num,#draw .num{color:#7e8fa3}
 .h{text-wrap:balance}
 
-/* 冒頭：天極を中心に巡る星の軌跡 */
+/* 冒頭：一本の赤い紐と、固く結ばれた一つの結び目 */
 .hero{position:relative;height:min(94svh,800px);min-height:600px;background:radial-gradient(90% 60% at 50% 30%,#10233a 0%,#081322 55%,var(--night) 100%);color:var(--frost);overflow:hidden}
-.hero canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
-.pole{position:absolute;left:50%;top:30%;width:34px;height:48px;transform:translate(-50%,-50%);filter:drop-shadow(0 0 10px rgba(159,245,224,.9)) drop-shadow(0 0 26px rgba(159,245,224,.45));animation:pole 5s ease-in-out infinite}
-@keyframes pole{50%{filter:drop-shadow(0 0 14px rgba(159,245,224,1)) drop-shadow(0 0 40px rgba(159,245,224,.6))}}
+.cord{position:absolute;left:0;right:0;top:0;height:42%;overflow:hidden;display:flex;flex-direction:column;align-items:center}
+.cord i{flex:0 0 12%;width:2.6px;background:#c9463b}
+.cord i:last-child{flex:1 1 0;background:linear-gradient(#c9463b,rgba(201,70,59,0))}
+.knot{display:block;flex:none;height:min(33svh,262px);width:auto;overflow:visible}
+.knot path{fill:none;stroke:#c9463b;stroke-width:2.05;stroke-linecap:round;stroke-linejoin:round}
+.knot .un{stroke:#0d1c2f;stroke-width:6.4}
 .hero .in{position:absolute;left:0;right:0;bottom:0;padding:0 22px 46px;text-align:center;background:linear-gradient(180deg,rgba(6,13,22,0),rgba(6,13,22,.82) 38%,rgba(6,13,22,.94))}
 .hero .by{font-size:13px;letter-spacing:.6em;color:#9fb2c4;padding-top:70px;margin-bottom:10px}
 .hero h1{font-family:"Shippori Mincho B1",var(--jp);color:var(--frost);font-size:clamp(40px,12vw,58px);font-weight:800;letter-spacing:.16em;line-height:1.2;margin:0 0 6px;text-shadow:0 0 34px rgba(159,245,224,.3)}
@@ -141,13 +144,12 @@ details p{font-size:14.5px;padding:0 0 14px;line-height:1.95}
 <body>
 
 <header class="hero">
- <canvas id="sky" aria-hidden="true"></canvas>
- <svg class="pole" viewBox="0 0 34 48" aria-hidden="true"><path d="M17 2L32 24L17 46L2 24Z" fill="none" stroke="#9ff5e0" stroke-width="1.4"/><circle cx="17" cy="24" r="2.4" fill="#eafffa"/></svg>
+ <div class="cord" aria-hidden="true"><i></i><svg class="knot" viewBox="0 0 120 236"><path d="M101.2 86.9C118.7 77.2 60 60.9 60 34.9V0"/><path d="M101.2 86.9L91.6 92.3L82.8 97.4L74.8 102.3L67.4 106.9L60.7 111.4L54.7 115.6L49.3 119.6L44.5 123.4L40.2 126.9L36.5 130.3L33.3 133.5L30.5 136.5L28.3 139.3L26.4 141.9L25.0 144.3L23.9 146.5L23.3 148.6L22.9 150.5L22.9 152.2L23.1 153.8L23.7 155.2L24.5 156.4L25.5 157.5L26.7 158.5L28.1 159.3L29.7 159.9L31.4 160.5L33.3 160.9L35.3 161.1L37.4 161.3L39.6 161.3L41.9 161.2L44.2 161.0L46.5 160.7L48.9 160.3L51.3 159.8L53.7 159.2L56.1 158.5L58.5 157.7L60.8 156.8L63.1 155.9L65.3 154.9L67.5 153.8L69.6 152.6L71.6 151.4L73.5 150.1L75.3 148.7L77.1 147.3L78.7 145.9L80.1 144.4L81.5 142.9L82.7 141.3L83.8 139.7L84.8 138.1L85.6 136.5L86.3 134.8L86.8 133.1L87.2 131.4L87.4 129.7L87.5 128.0L87.4 126.3L87.2 124.6L86.8 122.9L86.3 121.2L85.6 119.5L84.8 117.9L83.8 116.3L82.7 114.7L81.5 113.1L80.1 111.6L78.7 110.1L77.1 108.7L75.3 107.3L73.5 105.9L71.6 104.6L69.6 103.4L67.5 102.2L65.3 101.1L63.1 100.1L60.8 99.2L58.5 98.3L56.1 97.5L53.7 96.8L51.3 96.2L48.9 95.7L46.5 95.3L44.2 95.0L41.9 94.8L39.6 94.7L37.4 94.7L35.3 94.9L33.3 95.1L31.4 95.5L29.7 96.1L28.1 96.7L26.7 97.5L25.5 98.5L24.5 99.6L23.7 100.8L23.1 102.2L22.9 103.8L22.9 105.5L23.3 107.4L23.9 109.5L25.0 111.7L26.4 114.1L28.3 116.7L30.5 119.5L33.3 122.5L36.5 125.7L40.2 129.1L44.5 132.6L49.3 136.4L54.7 140.4L60.7 144.6L67.4 149.1L74.8 153.7L82.8 158.6L91.6 163.7L101.2 169.1C118.7 178.8 60 195.1 60 221.1V236"/><path class="un" d="M77.1 108.7L75.3 107.3L73.5 105.9L71.6 104.6L69.6 103.4L67.5 102.2L65.3 101.1"/><path d="M80.1 111.6L78.7 110.1L77.1 108.7L75.3 107.3L73.5 105.9L71.6 104.6L69.6 103.4L67.5 102.2L65.3 101.1L63.1 100.1L60.8 99.2"/><path class="un" d="M54.7 115.6L49.3 119.6L44.5 123.4L40.2 126.9L36.5 130.3L33.3 133.5L30.5 136.5"/><path d="M67.4 106.9L60.7 111.4L54.7 115.6L49.3 119.6L44.5 123.4L40.2 126.9L36.5 130.3L33.3 133.5L30.5 136.5L28.3 139.3L26.4 141.9"/><path class="un" d="M49.3 136.4L54.7 140.4L60.7 144.6L67.4 149.1L74.8 153.7L82.8 158.6L91.6 163.7"/><path d="M40.2 129.1L44.5 132.6L49.3 136.4L54.7 140.4L60.7 144.6L67.4 149.1L74.8 153.7L82.8 158.6L91.6 163.7L101.2 169.1"/></svg><i></i></div>
  <div class="in">
   <p class="by">神威</p>
   <h1 aria-label="霊視鑑定"><span style="--i:0">霊</span><span style="--i:1">視</span><span style="--i:2">鑑</span><span style="--i:3">定</span></h1>
-  <p class="yomi">九星気学と、生まれた日の星</p>
-  <p class="l1">願っているのに、動けない。<br>その手前で、いつも出てくる<br>ひとつの言葉を、神威が視ます。</p>
+  <p class="yomi">気の巡りと、霊視</p>
+  <p class="l1">平気なふりが、うまくなった。<br>その奥で、<br>まだ言えていないことを、<br>神威が視ます。</p>
   <a class="btn" href="#draw">無料で視てもらう</a>
  </div>
 </header>
@@ -180,7 +182,7 @@ details p{font-size:14.5px;padding:0 0 14px;line-height:1.95}
      <input type="time" id="BirthTime" name="birth_time" aria-label="生まれた時間">
      <select id="BirthPlace" name="birth_place" aria-label="生まれた場所"><option value="">都道府県</option><option value="北海道">北海道</option><option value="青森県">青森県</option><option value="岩手県">岩手県</option><option value="宮城県">宮城県</option><option value="秋田県">秋田県</option><option value="山形県">山形県</option><option value="福島県">福島県</option><option value="茨城県">茨城県</option><option value="栃木県">栃木県</option><option value="群馬県">群馬県</option><option value="埼玉県">埼玉県</option><option value="千葉県">千葉県</option><option value="東京都">東京都</option><option value="神奈川県">神奈川県</option><option value="新潟県">新潟県</option><option value="富山県">富山県</option><option value="石川県">石川県</option><option value="福井県">福井県</option><option value="山梨県">山梨県</option><option value="長野県">長野県</option><option value="岐阜県">岐阜県</option><option value="静岡県">静岡県</option><option value="愛知県">愛知県</option><option value="三重県">三重県</option><option value="滋賀県">滋賀県</option><option value="京都府">京都府</option><option value="大阪府">大阪府</option><option value="兵庫県">兵庫県</option><option value="奈良県">奈良県</option><option value="和歌山県">和歌山県</option><option value="鳥取県">鳥取県</option><option value="島根県">島根県</option><option value="岡山県">岡山県</option><option value="広島県">広島県</option><option value="山口県">山口県</option><option value="徳島県">徳島県</option><option value="香川県">香川県</option><option value="愛媛県">愛媛県</option><option value="高知県">高知県</option><option value="福岡県">福岡県</option><option value="佐賀県">佐賀県</option><option value="長崎県">長崎県</option><option value="熊本県">熊本県</option><option value="大分県">大分県</option><option value="宮崎県">宮崎県</option><option value="鹿児島県">鹿児島県</option><option value="沖縄県">沖縄県</option><option value="海外">海外</option></select>
     </div>
-    <p class="hp">分かると、生まれた時の星の位置まで細かく読めます。母子手帳に書いてあります。空いたままでも鑑定できます。</p>
+    <p class="hp">分かると、もともとの気質まで細かく読めます。母子手帳に書いてあります。空いたままでも鑑定できます。</p>
    </div>
    <div class="f">
     <label for="Worry">いま、気になっていること</label>
@@ -199,7 +201,7 @@ details p{font-size:14.5px;padding:0 0 14px;line-height:1.95}
    </div>
    <div class="cks">
     <input type="hidden" name="メール配信" id="optv" value="希望しない">
-    <label class="ck"><input type="checkbox" id="optin" checked><span>神威からのお知らせを、メールで受け取る<small>星のめぐりや受付のご案内。いつでも止められます。</small></span></label>
+    <label class="ck"><input type="checkbox" id="optin" checked><span>神威からのお知らせを、メールで受け取る<small>動く時期や受付のご案内。いつでも止められます。</small></span></label>
     <label class="ck"><input type="checkbox" id="adult" required><span>18歳以上です</span></label>
    </div>
   </div>
@@ -237,35 +239,10 @@ var CONFIG = {
   DAYS: '3日以内'                                  // 届くまでの目安。守れる日数だけ書く
 };
 function ymdOf(v) { var m = String(v || '').match(/^(\d{4})-(\d{2})-(\d{2})$/); return m ? m[1] + '-' + m[2] + '-' + m[3] : ''; }
-/** 冒頭の空：天極を中心に巡る星の軌跡（長く露光した北の夜空） */
-function sky(cv, px, py, n, k) {
-  n = n || 230; k = k || 1;
-  var ctx = cv.getContext('2d'), W, H, cx, cy, stars = [], still = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches, t0 = performance.now(), run = true, raf = 0;
-  var cols = ['232,240,246', '159,245,224', '143,201,245', '165,139,240'];
-  function size() {
-    var dpr = Math.min(2, window.devicePixelRatio || 1); W = cv.clientWidth; H = cv.clientHeight; cv.width = W * dpr; cv.height = H * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    cx = W * px; cy = H * py; var R = Math.hypot(Math.max(cx, W - cx), Math.max(cy, H - cy)), s = 20261007; stars = [];
-    var rnd = function () { s = (s * 16807) % 2147483647; return s / 2147483647; };
-    for (var i = 0; i < n; i++) { var v = rnd(); stars.push({ r: 14 + Math.pow(rnd(), .75) * R, a: rnd() * 6.2832, len: .12 + rnd() * .55, w: .35 + rnd() * 1.05, al: (.12 + rnd() * .5) * k, c: v < .64 ? cols[0] : v < .8 ? cols[1] : v < .93 ? cols[2] : cols[3] }); }
-  }
-  function frame(now) {
-    var rot = (now - t0) / 1000 * .018; ctx.clearRect(0, 0, W, H);
-    for (var i = 0; i < stars.length; i++) {
-      var st = stars[i], a = st.a + rot;
-      for (var k = 0; k < 4; k++) { ctx.beginPath(); ctx.arc(cx, cy, st.r, a - st.len * (1 - k / 4), a - st.len * (1 - (k + 1) / 4)); ctx.strokeStyle = 'rgba(' + st.c + ',' + (st.al * (k + 1) / 5).toFixed(3) + ')'; ctx.lineWidth = st.w; ctx.stroke(); }
-      ctx.beginPath(); ctx.arc(cx + Math.cos(a) * st.r, cy + Math.sin(a) * st.r, st.w * .85, 0, 6.2832); ctx.fillStyle = 'rgba(' + st.c + ',' + Math.min(1, st.al + .35).toFixed(3) + ')'; ctx.fill();
-    }
-    if (!still && run && cv.isConnected) raf = requestAnimationFrame(frame);
-  }
-  size(); frame(t0);
-  window.addEventListener('resize', function () { size(); if (still) frame(performance.now()); });
-  if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { run = es[0].isIntersecting; if (run && !still) { cancelAnimationFrame(raf); raf = requestAnimationFrame(frame); } }).observe(cv);
-}
 (function () {
   var $ = function (id) { return document.getElementById(id); };
   var live = /^(?!ここに)\S{8,}$/.test(CONFIG.ACCESS_KEY), T0 = Date.now(); // T0: 画面を開いた時刻（受け口は 3 秒未満の送信を受け取ったふりにする）
   $('daysText').textContent = CONFIG.DAYS;
-    try { sky($('sky'), .5, .3); } catch (x) { /* 空が描けなくても本文は読める */ }
   $('f').addEventListener('submit', function (e) {
     var bad = [];
     if (!$('Name').value.trim()) bad.push('お名前');
